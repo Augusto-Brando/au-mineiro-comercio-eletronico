@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Relatório · Au Mineiro · Trabalho Final de Comércio Eletrônico</title>
+<style>
+@page { size: A4; margin: 15mm 16mm 16mm 16mm;
+  @bottom-left { content: "Au Mineiro · Trabalho Final de Comércio Eletrônico"; font: 8pt Helvetica, Arial, sans-serif; color: #8a857b; }
+  @bottom-right { content: counter(page); font: 8pt Helvetica, Arial, sans-serif; color: #8a857b; } }
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+:root { --verde:#2F5D50; --ipe:#F2B632; --grafite:#2E2E2E; --creme:#F7F1E5; --linha:#ddd6c6; --cinza:#6b675e; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; color: var(--grafite); font: 10.5pt/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif; background: #fff; }
+.pagina { break-before: page; }
+.pagina > h2:first-child { margin-top: 0; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; color: var(--grafite); }
+h2 { font-size: 20pt; margin: 9mm 0 2mm; letter-spacing: -0.3px; break-after: avoid; }
+.ficha1 { font-size: 10pt; } .ficha1 p { margin-bottom: 1.5mm; } .ficha1 h3 { margin-top: 2.5mm; } .ficha1 table { font-size: 8.5pt; margin-bottom: 1.5mm; } .ficha1 td, .ficha1 th { padding: 0.9mm 1.4mm; } .ficha1 li { margin-bottom: 0.4mm; }
+.m08 { font-size: 8.5pt; } .m08 td, .m08 th { padding: 0.9mm 1.4mm; }
+h2 .num { color: #c4492e; margin-right: 6px; }
+.unid { break-after: avoid; }
+h2 + .unid { font: 8pt Helvetica, Arial, sans-serif; letter-spacing: 2px; color: var(--cinza); margin: 0 0 4mm; text-transform: uppercase; }
+h3 { font-size: 12.5pt; margin: 5mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+p { margin: 0 0 2.2mm; }
+ul { margin: 0 0 2.5mm; padding-left: 5mm; } li { margin-bottom: 0.8mm; }
+table { width: 100%; border-collapse: collapse; margin: 1.5mm 0 3mm; font-size: 9pt; break-inside: avoid; }
+th { text-align: left; font-weight: 600; border-bottom: 1.5px solid var(--grafite); padding: 1.4mm 1.6mm; vertical-align: bottom; }
+td { border-bottom: 1px solid var(--linha); padding: 1.2mm 1.6mm; vertical-align: top; }
+td.n, th.n { text-align: right; white-space: nowrap; } td.b { font-weight: 600; }
+tr.tot td { font-weight: 700; border-top: 1.5px solid var(--grafite); border-bottom: 1.5px solid var(--grafite); background: var(--creme); }
+tr.kpi td { background: #fff6dc; } td.conta { color: var(--cinza); font-size: 8.5pt; }
+.caixa { background: var(--creme); border-left: 4px solid var(--verde); padding: 3mm 4mm; margin: 2mm 0 3.5mm; break-inside: avoid; }
+.caixa.ipe { border-left-color: var(--ipe); background: #fff8e3; }
+.pv { font: italic 14pt/1.35 Georgia, serif; color: var(--verde); }
+mark { background: #fff1b8; padding: 0 2px; }
+code { font-size: 8.5pt; }
+.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm 4mm; margin: 2mm 0 3mm; }
+figure.print { margin: 0; break-inside: avoid; }
+figure.print img { width: 100%; max-height: 46mm; object-fit: contain; object-position: left top; border: 1px solid var(--linha); display: block; }
+figure.print.larga { grid-column: 1 / -1; } figure.print.larga img { max-height: 80mm; }
+figure.print .falta { display: none; }
+figure.print.vazio .falta { display: flex; flex-direction: column; height: 46mm; border: 1.5px dashed #c9bfa8; border-radius: 2mm; align-items: center; justify-content: center; text-align: center; color: #9b9483; font-size: 8.5pt; background: #fcfbf7; }
+figcaption { font-size: 8pt; color: var(--cinza); margin-top: 1mm; }
+.fonte { font-size: 7.8pt; color: var(--cinza); }
+sup { font-size: 6.5pt; color: var(--cinza); }
+/* capa */
+.capa { height: 266mm; display: flex; flex-direction: column; }
+.capa .topo { font: 8pt Helvetica, Arial, sans-serif; letter-spacing: 2.5px; color: var(--cinza); text-transform: uppercase; }
+.capa h1 { font-size: 34pt; line-height: 1.05; margin: 8mm 0 4mm; letter-spacing: -0.8px; }
+.capa .logo { width: 92mm; margin: 6mm 0 2mm; }
+.capa .sub { font-size: 12pt; color: var(--cinza); max-width: 150mm; }
+.capa .fichat { margin-top: 10mm; border-top: 2.5px solid var(--grafite); display: grid; grid-template-columns: repeat(4, 1fr); background: #f4f2ee; }
+.capa .fichat div { padding: 3mm; border-right: 1px solid #e2ded5; font-size: 9.5pt; }
+.capa .fichat small { display: block; font-size: 7pt; letter-spacing: 1.5px; color: var(--cinza); text-transform: uppercase; margin-bottom: 1mm; }
+.capa .grupo { margin-top: 9mm; font-size: 10.5pt; }
+.capa .grupo b { display: block; font-size: 7.5pt; letter-spacing: 1.5px; color: var(--cinza); text-transform: uppercase; font-weight: normal; margin-bottom: 1mm; }
+.capa .rodape { margin-top: auto; font-size: 9pt; color: var(--cinza); border-top: 1px solid var(--linha); padding-top: 3mm; display: flex; justify-content: space-between; }
+.sumario { margin-top: 9mm; columns: 2; font-size: 9.5pt; } .sumario div { margin-bottom: 1mm; }
+.check td:first-child { width: 7mm; font-size: 11pt; }
+</style></head><body>
+
+<section class="capa">
+  <div class="topo">UniAcademia · CES/JF · Comércio Eletrônico 2026/2 · Tecnologia em Marketing</div>
+  <h1>Trabalho Final:<br>construção de uma loja virtual</h1>
+  <img class="logo" src="img/logo.png" alt="Au Mineiro">
+  <div class="sub">Acessórios de passeio para cães feitos em Juiz de Fora. Do diagnóstico do negócio ao primeiro pedido de teste, aplicando as quatro unidades da disciplina.</div>
+  <div class="fichat">
+    <div><small>Loja</small>aumineiro.lojavirtualnuvem.com.br</div>
+    <div><small>Plataforma</small>Nuvemshop, plano Começo (SaaS)</div>
+    <div><small>Sobra por pedido</small>R$ 56,48 · 51%</div>
+    <div><small>LTV ÷ CAC previsto</small>2,58 no 1º trimestre</div>
+  </div>
+  <div class="grupo"><b>Integrantes</b>Augusto Brando Almeida · Arthur Schultz · Eduardo de Oliveira Ferreira · Pedro Lucas de Souza Caniato</div>
+  <div class="grupo"><b>Professor</b>Marcos Alexandre Miguel</div>
+  <div class="sumario">
+    <div>1 · Diagnóstico do negócio</div><div>2 · Plano comercial</div><div>3 · Loja no ar</div><div>4 · Loja confiável</div>
+    <div>Anexo A · Checklist de lançamento</div><div>Anexo B · Declaração de uso de IA</div><div>Anexo C · Fontes</div><div>Planilha: arquivo XLSX enviado à parte</div>
+  </div>
+  <div class="rodape"><span>Juiz de Fora, 26 de novembro de 2026</span><span>Empresa fictícia criada para fins acadêmicos · números estimados com premissas escritas</span></div>
+</section>
+<section class="pagina ficha1">
+<h2><span class="num">1</span>Diagnóstico do negócio</h2><div class="unid">Unidade I · Ficha do negócio</div>
+<div class="duas">
+<div>
+<h3 style="margin-top:0">Negócio e modelo: D2C</h3>
+<p><b>Au Mineiro</b> é uma marca própria de acessórios de passeio para cães (coleiras, peitorais, guias, bandanas), produzidos por um ateliê de costura parceiro em Juiz de Fora. O modelo é <b>D2C</b> (<i>direct-to-consumer</i>), um tipo de B2C em que o fabricante vende direto ao consumidor final.</p>
+<p><b>Por quê:</b> <b>margem</b> (sem comissão de marketplace, sobram R$ 21,29 a R$ 28,22 a mais por pedido); <b>dados do cliente</b> (e-mail e histórico viram recompra); <b>marca</b> (a origem mineira precisa de vitrine própria); <b>lotes pequenos</b> para testar estampas com pouco estoque.</p>
+<h3>Público-alvo e categoria</h3>
+<p><b>Categoria:</b> pet care, acessórios para cães. <b>Público:</b> tutores de cães de pequeno e médio porte, 22 a 40 anos, classes B e C, em cidades médias e capitais do Sudeste, começando por Juiz de Fora. Tratam o cão como da família, passeiam todo dia e descobrem produtos no Instagram e no TikTok.</p>
+<p><b>Persona:</b> Camila, 29 anos, mora em apartamento em JF com o Thor, SRD de 12 kg. Compra pelo celular, paga no Pix e desiste quando não sabe o tamanho.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Mercado brasileiro em números</h3>
+<ul><li>O setor pet faturou <b>R$ 77,96 bilhões em 2025</b> (+3,45%, o menor crescimento desde 2019)<sup>1</sup>.</li><li><b>Pet care</b> (acessórios, higiene e beleza) tem 5,7% do setor, cerca de R$ 3,9 bilhões; pet food, 55,5%<sup>2</sup>.</li><li>São 62,2 milhões de cães e 30,8 milhões de gatos no Brasil<sup>2</sup>.</li><li><b>Minas Gerais é o 2º estado do setor</b>: 7,96 milhões de cães e R$ 7,3 bilhões de faturamento em 2024<sup>3</sup>.</li><li>O e-commerce tinha só 6,8% das vendas do setor em 2023<sup>2</sup>: há espaço para crescer online.</li></ul>
+<h3>Calendário de vendas</h3>
+<table>
+<tr><th style="width:22%">Mês</th><th>Data de pico e oportunidade</th></tr>
+<tr><td>Jan–Fev</td><td>Férias e Carnaval (9/2): cinto veicular</td></tr>
+<tr><td>Maio</td><td>Dia das Mães (9/5): kits para "mãe de pet"</td></tr>
+<tr><td>Agosto</td><td>Dia do Cachorro (26/8) e ipê em flor</td></tr>
+<tr><td><b>Outubro</b></td><td><b>Dia dos Animais (4/10): maior data do setor</b></td></tr>
+<tr><td><b>Novembro</b></td><td><b>Black Friday (27/11): pet shops +38,9% na véspera em 2025<sup>4</sup></b></td></tr>
+<tr><td><b>Dezembro</b></td><td><b>Natal: kits de presente e bandanas</b></td></tr>
+</table>
+</div>
+</div>
+<h3>Quadro de 3 concorrentes</h3>
+<table>
+<tr><th>Concorrente</th><th>Preços</th><th>Frete</th><th>Prazo</th><th>Canais</th></tr>
+<tr><td><b>Zee.Dog</b><br><span class='fonte'>D2C premium (grupo Petz Cobasi)</span></td><td>Coleira R$ 79 · peitoral R$ 149 (antipuxão R$ 199) · guia R$ 159</td><td>Grátis acima de R$ 199; coleira para JF: R$ 11,21</td><td>~6 dias úteis</td><td>Site, 14 lojas próprias (nenhuma em JF), Petz, Cobasi, Instagram e TikTok; 3x sem juros</td></tr><tr><td><b>Petz</b><br><span class='fonte'>Varejo omnicanal</span></td><td>Coleira R$ 35,99 · peitoral R$ 35,99 · guia R$ 49,99 (Black Friday; cheio: R$ 69,99 a 99,99)</td><td>Grátis acima de R$ 199 no Sudeste; coleira para JF: R$ 5,90</td><td>1 dia; expressa em 3 h; retirada na loja de JF</td><td>Site, app, 266 lojas (1 em JF), assinatura; 3x sem juros (parcela mín. R$ 80)</td></tr><tr><td><b>ZaraBlue</b><br><span class='fonte'>Pequena marca (Jaú/SP)</span></td><td>Coleira R$ 29,90 · peitoral R$ 45,90 · guia R$ 26,90</td><td>Sem frete grátis informado; coleira para JF: R$ 14,65 a 37,88</td><td>5 a 14 dias úteis</td><td>Site próprio, WhatsApp, Instagram (3,7 mil seguidores); até 6x sem juros, ~5% off no Pix</td></tr>
+</table>
+<p class="fonte">Preços e frete consultados nos sites em 25/11/2026, com frete simulado para o CEP 36010-000<sup>6</sup>. Leitura: a Petz ganha em preço e rapidez em JF; a Zee.Dog cobra o dobro pela marca; a ZaraBlue é barata, mas demora. Nosso frete grátis começa em R$ 149, abaixo dos R$ 199 das duas maiores.</p>
+<div class="caixa" style="margin-bottom:0"><b>Posicionamento:</b> entre a marca premium e o artesanal barato: preço intermediário, qualidade de marca, origem local e a <b>primeira troca de tamanho grátis</b>, que ataca o maior medo de quem compra acessório pet pela internet.</div>
+</section>
+<section class="pagina">
+<h2><span class="num">2</span>Plano comercial</h2><div class="unid">Unidade II · Unidade econômica, canais e metas</div>
+<div class="caixa"><div class="fonte" style="margin-bottom:1mm">PROPOSTA DE VALOR</div><div class="pv">Acessórios de passeio para cães feitos à mão em Juiz de Fora, resistentes, bonitos e com a primeira troca de tamanho grátis.</div></div>
+
+<h3>Unidade econômica por produto (loja própria)</h3>
+<p>Custos variáveis por unidade vendida sozinha: imposto de 4% (Simples Nacional, Anexo I), embalagem de R$ 3,50, taxa de pagamento média de 5,22% + R$ 0,19 (mix de 45% Pix, 20% cartão à vista e 35% cartão em até 3x sem juros, com as taxas conferidas no painel do Nuvem Pago), frete grátis rateado (4,78%) e devoluções de 4%. Todos os produtos têm margem positiva: a menor é a do Porta-Saquinho com Mosquetão (44,6%) e a maior, a da Bandana Ipê (50,8%).</p>
+<table>
+<tr><th>Produto</th><th class="n">Preço</th><th class="n">Custo</th><th class="n">Outros custos variáveis</th><th class="n">Margem de contribuição</th><th class="n">%</th></tr>
+<tr><td>Coleira Trilha</td><td class='n'>R$ 59,90</td><td class='n'>R$ 16,50</td><td class='n'>R$ 14,47</td><td class='n b'>R$ 28,93</td><td class='n b'>48,3%</td></tr><tr><td>Peitoral Antipuxão Serra</td><td class='n'>R$ 119,90</td><td class='n'>R$ 34,00</td><td class='n'>R$ 25,27</td><td class='n b'>R$ 60,63</td><td class='n b'>50,6%</td></tr><tr><td>Guia Clássica 1,5 m</td><td class='n'>R$ 54,90</td><td class='n'>R$ 14,80</td><td class='n'>R$ 13,57</td><td class='n b'>R$ 26,53</td><td class='n b'>48,3%</td></tr><tr><td>Guia Mãos Livres</td><td class='n'>R$ 79,90</td><td class='n'>R$ 22,00</td><td class='n'>R$ 18,07</td><td class='n b'>R$ 39,83</td><td class='n b'>49,8%</td></tr><tr><td>Bandana Ipê</td><td class='n'>R$ 34,90</td><td class='n'>R$ 7,20</td><td class='n'>R$ 9,97</td><td class='n b'>R$ 17,73</td><td class='n b'>50,8%</td></tr><tr><td>Porta-Saquinho com Mosquetão</td><td class='n'>R$ 29,90</td><td class='n'>R$ 7,50</td><td class='n'>R$ 9,07</td><td class='n b'>R$ 13,33</td><td class='n b'>44,6%</td></tr><tr><td>Bolsinha de Petiscos</td><td class='n'>R$ 64,90</td><td class='n'>R$ 17,50</td><td class='n'>R$ 15,37</td><td class='n b'>R$ 32,03</td><td class='n b'>49,3%</td></tr><tr><td>Cinto de Segurança Veicular</td><td class='n'>R$ 44,90</td><td class='n'>R$ 11,50</td><td class='n'>R$ 11,77</td><td class='n b'>R$ 21,63</td><td class='n b'>48,2%</td></tr><tr><td>Coleira Refletiva Noite</td><td class='n'>R$ 64,90</td><td class='n'>R$ 19,00</td><td class='n'>R$ 15,37</td><td class='n b'>R$ 30,53</td><td class='n b'>47,0%</td></tr><tr><td>Kit Passeio Completo</td><td class='n'>R$ 129,90</td><td class='n'>R$ 38,80</td><td class='n'>R$ 27,07</td><td class='n b'>R$ 64,03</td><td class='n b'>49,3%</td></tr><tr class='tot'><td>Média ponderada pelo mix</td><td class='n'>R$ 74,00</td><td class='n'>R$ 20,57</td><td class='n'>R$ 17,01</td><td class='n b'>R$ 36,42</td><td class='n b'>49,2%</td></tr>
+</table>
+<div class="duas">
+<div>
+<h3>Modelo da seção 08: Peitoral Serra</h3>
+<table class="m08"><tr><th style="width:36%">Linha</th><th>Como calcular</th><th class="n" style="width:27%">Valor</th></tr><tr><td>Preço de venda</td><td>Preço da loja</td><td class='n'>R$ 119,90</td></tr><tr><td>Custo do produto</td><td>Material + costura</td><td class='n'>-R$ 34,00</td></tr><tr><td>Embalagem</td><td>Por pedido</td><td class='n'>-R$ 3,50</td></tr><tr><td>Imposto</td><td>4% do Simples</td><td class='n'>-R$ 4,80</td></tr><tr><td>Comissão do canal</td><td>0% com Nuvem Pago</td><td class='n'>R$ 0,00</td></tr><tr><td>Taxa de pagamento</td><td>5,22% + R$ 0,19</td><td class='n'>-R$ 6,45</td></tr><tr><td>Desconto no Pix</td><td>Não oferecido</td><td class='n'>R$ 0,00</td></tr><tr><td>Frete subsidiado</td><td>4,78% do preço</td><td class='n'>-R$ 5,73</td></tr><tr><td>Devoluções e perdas</td><td>4% do preço</td><td class='n'>-R$ 4,80</td></tr><tr class='tot'><td>Margem de contribuição</td><td>Preço − linhas acima</td><td class='n'>R$ 60,63 · 51%</td></tr></table>
+</div>
+<div>
+<h3>Regras comerciais justificadas pela margem</h3>
+<ul>
+<li><b>Frete grátis no Sudeste a partir de R$ 149:</b> custa em média R$ 5,31 por pedido (4,8% da receita); o mínimo fica acima do ticket médio (R$ 111,00) para puxar o segundo item e abaixo dos R$ 199 da Zee.Dog e da Petz.</li>
+<li><b>Até 3x sem juros, parcela mínima de R$ 30:</b> o painel do Nuvem Pago cobra 6,26% de juros da loja no 3x, somados aos 4,69% do cartão; como só 35% dos pedidos parcelam, a taxa média fica em 5,22%.</li>
+<li><b>Sem desconto no Pix:</b> o plano gratuito não permite desconto por meio de pagamento. O Pix já é o meio mais barato para a loja (0,99% contra 4,69% do cartão).</li>
+<li><b>Cupom de recompra de 10%:</b> a margem média cai de 49,2% para cerca de 39,2%, ainda positiva.</li>
+</ul>
+</div>
+</div>
+
+<h3>Canal de início: loja própria, com o Instagram como vitrine</h3>
+<p>Comparamos a sobra do mesmo pedido médio (R$ 111,00, 1,5 item) em três canais, com as tarifas de 2026 de cada um (detalhe por produto na aba "Canais" da planilha):</p>
+<table>
+<tr><th>Linha do pedido médio</th><th class="n">Loja própria (Nuvemshop)</th><th class="n">Mercado Livre (Clássico)</th><th class="n">Shopee</th></tr>
+<tr><td>Ticket médio (1,5 item)</td><td class='n'>R$ 111,00</td><td class='n'>R$ 111,00</td><td class='n'>R$ 111,00</td></tr><tr><td>Custo dos produtos</td><td class='n'>-R$ 30,85</td><td class='n'>-R$ 30,85</td><td class='n'>-R$ 30,85</td></tr><tr><td>Embalagem</td><td class='n'>-R$ 3,50</td><td class='n'>-R$ 3,50</td><td class='n'>-R$ 3,50</td></tr><tr><td>Imposto (4%)</td><td class='n'>-R$ 4,44</td><td class='n'>-R$ 4,44</td><td class='n'>-R$ 4,44</td></tr><tr><td>Comissão do canal</td><td class='n'>R$ 0,00</td><td class='n'>-R$ 19,51</td><td class='n'>-R$ 32,58</td></tr><tr><td>Taxa de pagamento</td><td class='n'>-R$ 5,98</td><td class='n'>R$ 0,00</td><td class='n'>R$ 0,00</td></tr><tr><td>Desconto no Pix (não oferecido)</td><td class='n'>R$ 0,00</td><td class='n'>R$ 0,00</td><td class='n'>R$ 0,00</td></tr><tr><td>Frete subsidiado</td><td class='n'>-R$ 5,31</td><td class='n'>-R$ 20,00</td><td class='n'>R$ 0,00</td></tr><tr><td>Devoluções e perdas (4%)</td><td class='n'>-R$ 4,44</td><td class='n'>-R$ 4,44</td><td class='n'>-R$ 4,44</td></tr><tr class='tot'><td>Sobra por pedido</td><td class='n'>R$ 56,48 · 51%</td><td class='n'>R$ 28,26 · 25%</td><td class='n'>R$ 35,19 · 32%</td></tr>
+</table>
+<p><b>Por margem:</b> a loja própria deixa R$ 56,48 por pedido, contra R$ 35,19 na Shopee e R$ 28,26 no Mercado Livre. A diferença de R$ 21,29 a R$ 28,22 por pedido é o que pagamos ao marketplace pelo tráfego; na loja própria esse dinheiro vira orçamento de aquisição (CAC previsto de R$ 39,46). <b>Por público:</b> nossa persona descobre acessórios no Instagram, não pesquisando preço no marketplace; o post leva direto à loja. <b>Na segunda compra</b>, quem fica com o cliente é a Au Mineiro (e-mail e histórico); no marketplace, o cliente é do marketplace. A Shopee fica como teste para a segunda fase, só para os itens de entrada (bandana e porta-saquinho).</p>
+
+<h3>Plano de aquisição e retenção</h3>
+<table>
+<tr><th>Frente</th><th>Ação</th><th class="n">Investimento/mês</th></tr>
+<tr><td>Busca</td><td>SEO nas páginas de produto ("coleira para cachorro", "peitoral antipuxão"); Google Shopping gratuito integrado à Nuvemshop</td><td class="n">R$ 0</td></tr>
+<tr><td>Mídia paga</td><td>Meta Ads (Reels e Stories) para tutores de cães de 22 a 40 anos no Sudeste, com prioridade num raio de 100 km de JF; remarketing de quem visitou o produto</td><td class="n">R$ 900 a R$ 1.000</td></tr>
+<tr><td>Conteúdo</td><td>3 vídeos por semana: "como medir seu cão", teste de resistência, passeios por JF (Morro do Imperador, Parque Halfeld)</td><td class="n">tempo do grupo</td></tr>
+<tr><td>Influência</td><td>3 microinfluenciadores pet de JF por mês: permuta de um kit + cupom próprio com 10% de comissão</td><td class="n">R$ 300</td></tr>
+<tr><td>Retenção: CRM</td><td>Sequência pós-venda (Etapa 3); filhotes recebem lembrete de troca de tamanho em 60 dias</td><td class="n">R$ 0</td></tr>
+<tr><td>Retenção: recompra</td><td>Cupom VOLTEI10 aos 45 dias; bandana nova a cada estação; programa "indique e ganhe R$ 15"</td><td class="n">no cupom</td></tr>
+<tr><td>Retenção: assinatura</td><td>Proposta para o 2º trimestre: "Clube da Bandana", uma bandana por estação a R$ 29,90 por trimestre</td><td class="n">a testar</td></tr>
+</table>
+
+<h3>Metas do 1º trimestre (dez/2026 a fev/2027) com a conta de cada indicador</h3>
+<table>
+<tr><th>Indicador</th><th class="n">Dez/26</th><th class="n">Jan/27</th><th class="n">Fev/27</th><th class="n">Trimestre</th><th>Conta</th></tr>
+<tr><td>Sessões</td><td class='n'>2.500</td><td class='n'>3.000</td><td class='n'>3.500</td><td class='n'>9.000</td><td class='conta'>meta de tráfego</td></tr><tr class=kpi><td>Taxa de conversão</td><td class='n'>1,20%</td><td class='n'>1,00%</td><td class='n'>1,20%</td><td class='n'>1,13%</td><td class='conta'>Pedidos ÷ Sessões</td></tr><tr><td>Pedidos</td><td class='n'>30</td><td class='n'>30</td><td class='n'>42</td><td class='n'>102</td><td class='conta'>Sessões × Conversão</td></tr><tr class=kpi><td>Ticket médio</td><td class='n'>R$ 111,00</td><td class='n'>R$ 111,00</td><td class='n'>R$ 111,00</td><td class='n'>R$ 111,00</td><td class='conta'>Receita ÷ Pedidos</td></tr><tr><td>Receita</td><td class='n'>R$ 3.330</td><td class='n'>R$ 3.330</td><td class='n'>R$ 4.662</td><td class='n'>R$ 11.322</td><td class='conta'>Pedidos × Ticket médio</td></tr><tr><td>Investimento em aquisição</td><td class='n'>R$ 1.300</td><td class='n'>R$ 1.200</td><td class='n'>R$ 1.300</td><td class='n'>R$ 3.800</td><td class='conta'>Mídia paga + Influência</td></tr><tr><td>Novos clientes</td><td class='n'>30</td><td class='n'>28</td><td class='n'>38</td><td class='n'>96</td><td class='conta'>Pedidos × (1 − % recompra)</td></tr><tr class=kpi><td>CAC</td><td class='n'>R$ 43,33</td><td class='n'>R$ 42,11</td><td class='n'>R$ 34,39</td><td class='n'>R$ 39,46</td><td class='conta'>Investimento ÷ Novos clientes</td></tr><tr class=kpi><td>ROAS</td><td class='n'>2,33x</td><td class='n'>2,59x</td><td class='n'>3,26x</td><td class='n'>2,73x</td><td class='conta'>Receita atribuída à mídia (70%) ÷ Mídia paga</td></tr><tr class=kpi><td>LTV (24 meses)</td><td class='n'>R$ 101,66</td><td class='n'>R$ 101,66</td><td class='n'>R$ 101,66</td><td class='n'>R$ 101,66</td><td class='conta'>Margem por pedido × 1,8 pedido</td></tr><tr><td>LTV ÷ CAC</td><td class='n'>2,35x</td><td class='n'>2,41x</td><td class='n'>2,96x</td><td class='n'>2,58x</td><td class='conta'>LTV ÷ CAC</td></tr>
+</table>
+<p class="fonte">Linhas destacadas: os 5 indicadores pedidos. Conversão abaixo da média de 1,65% do e-commerce brasileiro, por ser uma loja nova. Pedidos de recompra: 0%, 5% e 10% no mês. Investimento: mídia paga de R$ 2.900 + influência de R$ 900 no trimestre.</p>
+<div class="caixa ipe">
+<b>Leitura do LTV ÷ CAC = 2,58.</b> Cada cliente novo custa R$ 39,46 e deixa R$ 101,66 de margem em 24 meses. O negócio se paga já no primeiro pedido (CAC máximo de R$ 56,48), mas ainda fica abaixo de 3, a referência de crescimento saudável. Para chegar a 3, uma destas alavancas basta: <b>(a)</b> subir a recompra de 1,8 para 2,10 pedidos por cliente com o CRM; <b>(b)</b> baixar o CAC para R$ 33,89 com mais conteúdo orgânico e influência paga por comissão; <b>(c)</b> aumentar o ticket com o kit e o frete grátis a partir de R$ 149. O ROAS de equilíbrio é 1,97x: a meta de 2,73x no trimestre deixa folga. Mesmo pagando todo o marketing, o trimestre fecha com R$ 1.961 de margem.
+</div>
+</section>
+<section>
+<h2><span class="num">3</span>Loja no ar</h2><div class="unid">Unidade III · aumineiro.lojavirtualnuvem.com.br</div>
+<h3>Plataforma: SaaS (Nuvemshop, plano Começo)</h3>
+<table>
+<tr><th>Critério</th><th>Nuvemshop Começo · SaaS</th><th>Shopify · SaaS</th><th>WooCommerce · código aberto</th></tr>
+<tr><td>Custo para o trabalho</td><td><b>R$ 0, sem prazo</b></td><td>3 dias grátis, depois R$ 5/mês por 3 meses (cartão)</td><td>Grátis, mas exige hospedagem</td></tr>
+<tr><td>Loja pública com HTTPS</td><td><b>Sim, SSL automático</b></td><td>Protegida por senha até escolher plano</td><td>Depende da hospedagem</td></tr>
+<tr><td>Pix, cartão e parcelamento</td><td><b>Nuvem Pago nativo, antifraude com IA</b></td><td>Shopify Payments não opera no Brasil; precisa de app</td><td>Plugin de gateway</td></tr>
+<tr><td>Frete por CEP</td><td>Nuvem Envio (Correios)</td><td>App de frete</td><td>Plugin</td></tr>
+<tr><td>Modo de teste (sandbox)</td><td>Não tem: compra teste oficial</td><td>Gateway de teste</td><td>Sandbox do plugin</td></tr>
+<tr><td>Manutenção</td><td>A plataforma cuida</td><td>A plataforma cuida</td><td>O grupo cuida</td></tr>
+</table>
+<p><b>Motivo:</b> a loja precisa ficar no ar até a divulgação das notas sem custo e sem risco de cair. O plano Começo é gratuito e sem prazo, não cobra tarifa por venda com o Nuvem Pago e já traz Pix, cartão, parcelamento, antifraude, frete por CEP, carrinho abandonado e SSL. Uma solução <i>headless</i> exigiria desenvolvimento próprio, fora do escopo e do prazo. As limitações aceitas: cadastro manual dos produtos, um único layout (Ipanema), nenhum ambiente de teste de pagamento e, só nos planos pagos, desconto por meio de pagamento e e-mail automático de carrinho abandonado.</p>
+<h3>Vitrine</h3>
+<p>Identidade visual com logo próprio, cores Verde Mata (#2F5D50) e Amarelo Ipê (#F2B632) e o slogan "Passeio bonito, cão seguro". A página inicial mostra a proposta de valor no banner e uma faixa de benefícios. As páginas Sobre nós, Contato, Trocas e devoluções, Guia de tamanhos e Aviso de privacidade estão no rodapé, junto com os dados legais.</p>
+<div class="grade"><figure class="print" data-arq="01-home"><img src="prints/01-home.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/01-home.png</code></div><figcaption>Página inicial com banner e faixa de benefícios</figcaption></figure><figure class="print" data-arq="02-rodape"><img src="prints/02-rodape.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/02-rodape.png</code></div><figcaption>Rodapé: páginas institucionais, CNPJ e endereço</figcaption></figure></div>
+
+<h3>Catálogo: 10 produtos, 25 variações, 213 unidades em estoque</h3>
+<table><tr><th>Produto</th><th>Variação</th><th>SKU</th><th class="n">Preço</th><th class="n">Estoque</th></tr><tr><td>Coleira Trilha</td><td>Tamanho: P, M, G</td><td><code>AUM-COL-…</code></td><td class='n'>R$ 59,90</td><td class='n'>28</td></tr><tr><td>Peitoral Antipuxão Serra</td><td>Tamanho: P, M, G</td><td><code>AUM-PEI-…</code></td><td class='n'>R$ 119,90</td><td class='n'>22</td></tr><tr><td>Guia Clássica 1,5 m</td><td>Cor: Grafite, Verde Mata</td><td><code>AUM-GUI-…</code></td><td class='n'>R$ 54,90</td><td class='n'>22</td></tr><tr><td>Guia Mãos Livres</td><td>Cor: Grafite, Verde Mata</td><td><code>AUM-GML-…</code></td><td class='n'>R$ 79,90</td><td class='n'>12</td></tr><tr><td>Bandana Ipê</td><td>Tamanho: P, M, G</td><td><code>AUM-BAN-…</code></td><td class='n'>R$ 34,90</td><td class='n'>32</td></tr><tr><td>Porta-Saquinho com Mosquetão</td><td>Cor: Grafite, Verde Mata</td><td><code>AUM-PSQ-…</code></td><td class='n'>R$ 29,90</td><td class='n'>27</td></tr><tr><td>Bolsinha de Petiscos</td><td>Cor: Grafite, Verde Mata</td><td><code>AUM-BOL-…</code></td><td class='n'>R$ 64,90</td><td class='n'>16</td></tr><tr><td>Cinto de Segurança Veicular</td><td>Cor: Grafite, Verde Mata</td><td><code>AUM-CIN-…</code></td><td class='n'>R$ 44,90</td><td class='n'>16</td></tr><tr><td>Coleira Refletiva Noite</td><td>Tamanho: P, M, G</td><td><code>AUM-REF-…</code></td><td class='n'>R$ 64,90</td><td class='n'>20</td></tr><tr><td>Kit Passeio Completo</td><td>Tamanho: P, M, G</td><td><code>AUM-KIT-…</code></td><td class='n'>R$ 129,90</td><td class='n'>18</td></tr></table>
+<p>Cada produto tem título, fotos, descrição com medidas, variação, SKU, preço, estoque, peso e dimensões (para o frete). A busca interna foi testada com os termos "coleira", "peitoral" e "bandana".</p>
+<div class="grade"><figure class="print" data-arq="03-produto"><img src="prints/03-produto.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/03-produto.png</code></div><figcaption>Página de produto: variação, preço, parcelas e frete por CEP</figcaption></figure><figure class="print" data-arq="04-lista-produtos"><img src="prints/04-lista-produtos.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/04-lista-produtos.png</code></div><figcaption>Painel: 10 produtos com SKU e estoque</figcaption></figure><figure class="print" data-arq="05-busca"><img src="prints/05-busca.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/05-busca.png</code></div><figcaption>Busca interna testada</figcaption></figure></div>
+
+<h3>Checkout</h3>
+<p>Compra <b>sem cadastro obrigatório</b> (o cliente compra como visitante; só o CPF é exigido para a nota). <b>Frete e prazo</b> aparecem pelo CEP na página do produto e no carrinho. A <b>recuperação de carrinho abandonado</b> é feita pelo painel, que lista os carrinhos e envia o link de recuperação por e-mail; no plano gratuito o envio é manual (o automático exige o plano Essencial).</p>
+<div class="grade"><figure class="print" data-arq="06-carrinho-frete"><img src="prints/06-carrinho-frete.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/06-carrinho-frete.png</code></div><figcaption>Carrinho com frete e prazo calculados pelo CEP</figcaption></figure><figure class="print" data-arq="07-checkout-convidado"><img src="prints/07-checkout-convidado.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/07-checkout-convidado.png</code></div><figcaption>Checkout sem cadastro obrigatório</figcaption></figure><figure class="print" data-arq="13-carrinho-abandonado"><img src="prints/13-carrinho-abandonado.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/13-carrinho-abandonado.png</code></div><figcaption>Carrinhos abandonados: recuperação por e-mail</figcaption></figure></div>
+<h3>Pagamento</h3>
+<p>Nuvem Pago com <b>Pix</b>, <b>boleto</b>, <b>cartão de crédito</b> e <b>parcelamento em até 3x sem juros</b> com parcela mínima de R$ 30, regras justificadas na Etapa 2. O antifraude é nativo. <b>Modo de teste:</b> o Nuvem Pago não oferece ambiente de teste (sandbox). Seguimos o procedimento oficial de compra teste da Nuvemshop: pedido com dados diferentes dos do lojista, pagamento por Pix gerado e não pago e cancelamento como "Venda de teste". Assim, nenhum valor real foi cobrado. Cartão e parcelamento foram validados até a tela de pagamento, sem cobrança.</p>
+<div class="grade"><figure class="print" data-arq="08-pagamento"><img src="prints/08-pagamento.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/08-pagamento.png</code></div><figcaption>Checkout: Pix, boleto, cartão e parcelas</figcaption></figure><figure class="print" data-arq="09-config-nuvem-pago"><img src="prints/09-config-nuvem-pago.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/09-config-nuvem-pago.png</code></div><figcaption>Nuvem Pago: 3x sem juros, parcela mínima de R$ 30</figcaption></figure></div>
+
+<h3>Logística</h3>
+<p>Envio pelo Nuvem Envio (Correios: PAC, SEDEX e Mini Envios), postagem em até 2 dias úteis. <b>Frete grátis para o Sudeste a partir de R$ 149</b>; abaixo disso, o cliente paga o frete calculado. A <b>política de trocas</b> está publicada: arrependimento em 7 dias (art. 49 do CDC), primeira troca de tamanho grátis em 30 dias e defeito em 90 dias.</p>
+<div class="grade"><figure class="print" data-arq="10-frete-gratis"><img src="prints/10-frete-gratis.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/10-frete-gratis.png</code></div><figcaption>Regra de frete grátis por região e valor</figcaption></figure><figure class="print" data-arq="14-emails-automaticos"><img src="prints/14-emails-automaticos.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/14-emails-automaticos.png</code></div><figcaption>E-mails automáticos ativos</figcaption></figure></div>
+<h3>Pós-venda: sequência de mensagens do pedido</h3>
+<table>
+<tr><th>Mensagem</th><th>Quando</th><th>Conteúdo</th><th>Como</th></tr>
+<tr><td>Confirmação</td><td>Na compra e no pagamento</td><td>Resumo do pedido e prazo de postagem</td><td>Automático (Nuvemshop)</td></tr>
+<tr><td>Rastreio</td><td>Na postagem</td><td>Código de rastreio e prazo</td><td>Automático (Nuvem Envio)</td></tr>
+<tr><td>Entrega</td><td>Na entrega</td><td>Dicas de ajuste e lembrete da troca grátis</td><td>Automático (Nuvem Envio)</td></tr>
+<tr><td>Avaliação</td><td>7 dias após a entrega</td><td>Pedido de avaliação com foto</td><td>App de avaliação ou e-mail manual</td></tr>
+<tr><td>Recompra</td><td>45 dias após a entrega</td><td>Cupom VOLTEI10 (10% por 15 dias)</td><td>E-mail marketing para a lista de clientes</td></tr>
+</table>
+<div style="break-inside:avoid"><h3>Pedido de teste: registro de atritos</h3>
+<p>Compra completa na própria loja, do carrinho ao e-mail de confirmação, em <mark>[data do teste]</mark>. Cada problema encontrado e o que foi corrigido:</p>
+<table>
+<tr><th style="width:22%">Etapa</th><th>Atrito encontrado</th><th>O que foi corrigido</th></tr>
+<tr><td>Pagamento (montagem)</td><td>O banner prometia 5% off no Pix, mas o plano gratuito não permite desconto por meio de pagamento</td><td>Promessa retirada do banner, da faixa e das páginas; planilha recalculada sem o desconto</td></tr>
+<tr><td>Pagamento (montagem)</td><td>O painel mostrou que o 3x sem juros custa 6,26% de juros para a loja, e não 3% como estimado</td><td>Premissa corrigida para 10,95% no parcelado; a regra de 3x foi mantida porque a margem continua positiva</td></tr>
+<tr><td>Carrinho / frete</td><td>O PAC real para São Paulo saiu R$ 20,82, acima dos R$ 18 estimados; peso digitado como 0,010 kg pela máscara do campo</td><td>Premissa de frete atualizada; pesos corrigidos para 0,100 kg e conferidos no cálculo de frete</td></tr>
+<tr><td>Checkout e e-mail</td><td><mark>preencher após o pedido de teste</mark></td><td><mark>preencher</mark></td></tr>
+</table></div>
+<div class="grade"><figure class="print" data-arq="11-pedido-confirmado"><img src="prints/11-pedido-confirmado.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/11-pedido-confirmado.png</code></div><figcaption>Tela de confirmação do pedido de teste</figcaption></figure><figure class="print" data-arq="12-email-confirmacao"><img src="prints/12-email-confirmacao.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/12-email-confirmacao.png</code></div><figcaption>E-mail de confirmação recebido</figcaption></figure></div>
+</section>
+<section>
+<h2><span class="num">4</span>Loja confiável</h2><div class="unid">Unidade IV · Segurança, LGPD, consumidor e IA</div>
+<table>
+<tr><th style="width:17%">Requisito</th><th>Como a loja atende</th><th style="width:16%">Evidência</th></tr>
+<tr><td><b>Segurança</b></td><td>HTTPS com certificado TLS válido, ativado automaticamente no domínio da Nuvemshop. Verificação em duas etapas ativa no painel (app autenticador). Ela também protege o Nuvem Pago, porque o código é pedido para transferir saldo e alterar meios de pagamento.</td><td>Prints 15 e 16</td></tr>
+<tr><td><b>LGPD</b></td><td>Aviso de privacidade publicado, com controlador, encarregado, dados coletados, finalidade, <b>base legal de cada dado</b>, compartilhamento, prazos e direitos. Aviso de cookies na entrada da loja. Canal do titular: e-mail com assunto "Privacidade", resposta em até 15 dias.</td><td>Print 17</td></tr>
+<tr><td><b>Consumidor</b></td><td>Razão social, CNPJ, endereço e contatos no rodapé (Decreto 7.962/2013, art. 2º). Preço total com frete mostrado antes do pagamento. Direito de arrependimento em 7 dias com devolução integral (art. 49 do CDC), na política de trocas.</td><td>Prints 02 e 06</td></tr>
+</table>
+<h3>Base legal de cada dado coletado</h3>
+<table>
+<tr><th>Dado</th><th>Finalidade</th><th>Base legal (Lei 13.709/2018)</th></tr>
+<tr><td>Nome, CPF, e-mail, telefone, endereço</td><td>Processar e entregar o pedido</td><td>Execução de contrato (art. 7º, V)</td></tr>
+<tr><td>CPF e valores do pedido</td><td>Nota fiscal</td><td>Obrigação legal (art. 7º, II)</td></tr>
+<tr><td>Dados de pagamento (no Nuvem Pago)</td><td>Cobrança e antifraude</td><td>Execução de contrato e proteção do crédito (art. 7º, V e X)</td></tr>
+<tr><td>IP e registros de acesso</td><td>Guarda por 6 meses (Marco Civil, art. 15)</td><td>Obrigação legal (art. 7º, II)</td></tr>
+<tr><td>Cookies de análise e anúncios</td><td>Medir visitas e anúncios</td><td>Consentimento (art. 7º, I)</td></tr>
+<tr><td>E-mail para newsletter</td><td>Ofertas e lançamentos</td><td>Consentimento (art. 7º, I)</td></tr>
+<tr><td>E-mail e histórico de clientes</td><td>Avaliação e recompra</td><td>Legítimo interesse (art. 7º, IX), com opção de sair</td></tr>
+</table>
+<p><b>Como o cliente pede para apagar os dados:</b> escreve para o e-mail da loja com o assunto "Privacidade"; confirmamos a identidade pelo e-mail da compra e respondemos em até 15 dias. Apagamos o cadastro e a lista de marketing. Os dados da nota fiscal ficam bloqueados até o fim do prazo fiscal de 5 anos e depois são eliminados.</p>
+<h3>Inteligência artificial aplicada</h3>
+<table>
+<tr><th style="width:20%">Aplicação</th><th>O que faz</th><th>Dado que usa</th><th>Base legal</th></tr>
+<tr><td><b>Em uso:</b> antifraude do Nuvem Pago</td><td>Modelo de IA que analisa cada pagamento e bloqueia transações suspeitas antes da aprovação</td><td>Valor, cartão (tokenizado), CPF, endereço, IP e dispositivo</td><td>Proteção do crédito (art. 7º, X) e legítimo interesse na prevenção a fraudes (art. 7º, IX)</td></tr>
+<tr><td><b>Proposta:</b> assistente de tamanho</td><td>Chat na página do produto e no WhatsApp que recomenda o tamanho a partir de raça, peso e medidas do cão</td><td>Raça, peso e medidas do pet; nome e telefone do tutor (guardados por 6 meses)</td><td>Procedimentos preliminares a contrato, a pedido do titular (art. 7º, V)</td></tr>
+</table>
+<p>O assistente ataca o principal custo evitável da operação: cada ponto percentual a menos em trocas de tamanho aumenta a sobra do pedido médio em cerca de R$ 1,11.</p>
+<div class="grade"><figure class="print" data-arq="15-https"><img src="prints/15-https.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/15-https.png</code></div><figcaption>Cadeado HTTPS e certificado válido</figcaption></figure><figure class="print" data-arq="16-2fa"><img src="prints/16-2fa.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/16-2fa.png</code></div><figcaption>Verificação em duas etapas ativa</figcaption></figure><figure class="print" data-arq="17-privacidade-cookies"><img src="prints/17-privacidade-cookies.png" alt="" onerror="this.closest('figure').classList.add('vazio');this.remove()"><div class="falta">Inserir print<br><code>prints/17-privacidade-cookies.png</code></div><figcaption>Aviso de privacidade publicado e aviso de cookies na entrada</figcaption></figure></div>
+</section>
+<section>
+<div style="break-inside:avoid"><h2><span class="num">A</span>Checklist de lançamento</h2><div class="unid">Seção 09 do enunciado · uma evidência por item</div>
+<table class="check">
+<tr><th></th><th style="width:14%">Grupo</th><th>Item</th><th>Evidência</th></tr>
+<tr data-prints=""><td class='marca'>☑</td><td>Negócio</td><td>Ficha do negócio revisada</td><td>Etapa 1 deste relatório</td></tr><tr data-prints=""><td class='marca'>☑</td><td></td><td>Margem positiva em todos os produtos</td><td>Etapa 2 e planilha, aba Unidade por produto (menor: 44,6%)</td></tr><tr data-prints=""><td class='marca'>☑</td><td></td><td>Metas dos 5 indicadores definidas</td><td>Etapa 2 e planilha, aba Metas 1º tri</td></tr><tr data-prints="03-produto 04-lista-produtos"><td class='marca'>☐</td><td>Loja</td><td>10 produtos com foto, descrição e SKU</td><td>Prints 03 e 04</td></tr><tr data-prints="05-busca"><td class='marca'>☐</td><td></td><td>Busca interna testada</td><td>Print 05</td></tr><tr data-prints="06-carrinho-frete 07-checkout-convidado 11-pedido-confirmado 12-email-confirmacao"><td class='marca'>☐</td><td></td><td>Pedido simulado do início ao fim</td><td>Prints 06, 07, 11 e 12</td></tr><tr data-prints="08-pagamento 09-config-nuvem-pago"><td class='marca'>☐</td><td>Operação</td><td>Pix, cartão e parcelamento ativos</td><td>Prints 08 e 09</td></tr><tr data-prints="06-carrinho-frete"><td class='marca'>☐</td><td></td><td>Frete e prazo exibidos no carrinho</td><td>Print 06</td></tr><tr data-prints="13-carrinho-abandonado 14-emails-automaticos"><td class='marca'>☐</td><td></td><td>E-mails de pós-venda programados</td><td>Prints 13 e 14</td></tr><tr data-prints="15-https 16-2fa"><td class='marca'>☐</td><td>Confiança</td><td>HTTPS e dois fatores ativos</td><td>Prints 15 e 16</td></tr><tr data-prints="17-privacidade-cookies"><td class='marca'>☐</td><td></td><td>Aviso de privacidade e de cookies publicados</td><td>Print 17</td></tr><tr data-prints="02-rodape"><td class='marca'>☐</td><td></td><td>CNPJ, endereço e política de trocas visíveis</td><td>Print 02 e página Trocas e devoluções</td></tr>
+</table></div>
+<p class="fonte">Os itens com print ficam marcados (☑) automaticamente quando o arquivo da imagem é colocado na pasta <code>prints</code> e o PDF é gerado de novo.</p>
+
+<h2><span class="num">B</span>Declaração de uso de IA</h2><div class="unid">Seção 07 do enunciado</div>
+<table>
+<tr><th style="width:18%">Ferramenta</th><th>Em que parte do trabalho</th><th style="width:36%">O que o grupo revisou ou mudou</th></tr>
+<tr><td>Claude (Anthropic), modelo Opus 5.5</td><td>Pesquisa de dados de mercado, taxas e tarifas (com as fontes do Anexo C); estrutura e fórmulas da planilha; rascunho dos textos da loja (páginas institucionais, aviso de privacidade, e-mails), das descrições dos produtos e deste relatório; logo, banner e ilustrações dos produtos (desenhados em código); configuração da loja no painel da Nuvemshop pelo navegador (produtos, páginas, layout, frete e cupom), com a conta criada pelo grupo; roteiro da apresentação.</td><td><mark>Preencher com o que o grupo conferiu e alterou. Exemplos: conferimos as taxas no painel do Nuvem Pago; ajustamos custos e preços; reescrevemos a persona; testamos as fórmulas.</mark></td></tr>
+</table>
+<p>O grupo responde por todos os números, textos e decisões deste trabalho e consegue explicá-los na arguição sem apoio da ferramenta.</p>
+
+<div style="break-inside:avoid"><h2><span class="num">C</span>Fontes</h2><div class="unid">Consultas feitas em novembro de 2026</div>
+<ol class="fonte" style="padding-left:5mm; columns:2; column-gap:8mm"><li>Band. Setor pet no Brasil movimenta R$ 77,9 bi (12/08/2026), com dados do balanço Abinpet/IPB. band.com.br/pets</li><li>Abinpet/IPB (Abempet). Dados de mercado 2024, slides com dados de 2023. abinpet.org.br/dados-de-mercado</li><li>Diário do Comércio. Minas Gerais é o segundo maior mercado pet brasileiro (29/09/2025). diariodocomercio.com.br</li><li>CartaCapital. Dados de transações da Rede/Itaú na véspera da Black Friday (28/11/2025). cartacapital.com.br</li><li>Nuvemshop. Radar do E-commerce D2C, outubro de 2026 (Pix em 51% dos pedidos; frete grátis em 30%). nuvemshop.com.br/radar-ecommerce-d2c</li><li>Sites consultados em 25/11/2026: zeedog.com.br, petz.com.br (inclusive a loja de Juiz de Fora), coleiraszarablue.com.br.</li><li>E-commerce Brasil. O e-commerce no Brasil em 2025 (taxa de conversão média de 1,65%, Neotrust). ecommercebrasil.com.br</li>
+<li>Nuvemshop, Central de Atendimento: plano Começo, taxas do Nuvem Pago, compra teste, verificação em duas etapas, SSL, carrinho abandonado (artigos de 2026). atendimento.nuvemshop.com.br</li>
+<li>Shopify, Planos e preços e Teste grátis (2026). shopify.com/br/precos</li>
+<li>Shopee, tabela de comissões para CNPJ vigente desde 01/10/2026 (Central do Varejo; Priceva). Mercado Livre, tarifas do anúncio Clássico 2026 (Ruacep; Bling).</li>
+<li>Brasil. Lei 8.078/1990 (CDC), arts. 26 e 49; Decreto 7.962/2013; Lei 12.965/2014 (Marco Civil), art. 15; Lei 13.709/2018 (LGPD), arts. 7º, 18 e 19; LC 123/2006 (Simples Nacional).</li>
+</ol></div>
+</section>
+<script>window.addEventListener('load', function () { 
+
+(function () {
+  var faltando = {};
+  document.querySelectorAll('figure.print').forEach(function (f) { if (f.classList.contains('vazio')) faltando[f.dataset.arq] = true; });
+  document.querySelectorAll('tr[data-prints]').forEach(function (tr) {
+    var ps = tr.dataset.prints.split(' ').filter(Boolean);
+    if (!ps.length) return;
+    var ok = ps.every(function (p) { return !faltando[p]; });
+    tr.querySelector('.marca').textContent = ok ? '☑' : '☐';
+  });
+})();
+ });</script>
+</body></html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leia-me · Trabalho Au Mineiro</title>
+<style>
+  :root { --verde:#2F5D50; --ipe:#F2B632; --grafite:#2E2E2E; --creme:#F7F1E5; --linha:#e3dccd; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#fff; color:var(--grafite); font: 16px/1.6 -apple-system, "Segoe UI", Arial, sans-serif; }
+  header { background:var(--creme); border-bottom:1px solid var(--linha); padding:28px 16px; }
+  header .wrap, main { max-width: 860px; margin: 0 auto; }
+  main { padding: 8px 16px 64px; }
+  h1 { margin:0 0 6px; font-size: 28px; }
+  h2 { margin: 36px 0 8px; font-size: 21px; color: var(--verde); border-bottom: 2px solid var(--ipe); padding-bottom: 4px; }
+  table { border-collapse: collapse; width:100%; font-size:15px; margin: 8px 0; }
+  th, td { border:1px solid var(--linha); padding:7px 9px; text-align:left; vertical-align:top; }
+  th { background: var(--creme); }
+  a { color: var(--verde); }
+  .aviso { background:#fff6db; border:1px solid var(--ipe); border-radius:8px; padding:10px 14px; margin: 12px 0; }
+  li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Trabalho Final de Comércio Eletrônico · Au Mineiro</h1>
+  <div>Loja de acessórios de passeio para cães (empresa fictícia de Juiz de Fora). Grupo: Augusto Brando Almeida, Arthur Schultz, Eduardo de Oliveira Ferreira e Pedro Lucas de Souza Caniato.</div>
+</div></header>
+<main>
+
+<h2>O que já está pronto</h2>
+<table>
+  <tr><th>Arquivo</th><th>O que é</th></tr>
+  <tr><td><a href="01_Relatorio/Relatorio_AuMineiro.pdf">01_Relatorio/Relatorio_AuMineiro.pdf</a></td><td>Relatório com as 4 etapas, checklist, declaração de IA e fontes (12 páginas). Os espaços tracejados são os prints que faltam.</td></tr>
+  <tr><td>01_Relatorio/Relatorio_AuMineiro.html</td><td>Fonte do PDF. Edite aqui os campos amarelos.</td></tr>
+  <tr><td>01_Relatorio/gerar_pdf.command</td><td>Dois cliques refazem o PDF com os prints da pasta <code>prints</code>.</td></tr>
+  <tr><td>01_Relatorio/Relatorio_AuMineiro_editavel.docx</td><td>Mesmo texto em Word, para quem preferir editar no Google Docs ou no Word (formatação simples).</td></tr>
+  <tr><td><a href="02_Planilha/Planilha_AuMineiro_Unidade_Economica.xlsx">02_Planilha/Planilha_AuMineiro_Unidade_Economica.xlsx</a></td><td>Unidade econômica dos 10 produtos, comparação de 3 canais, pedido médio, teste do frete e metas dos 5 indicadores, tudo com fórmulas. Abre no Excel ou no Google Sheets.</td></tr>
+  <tr><td><a href="03_Loja/Guia_Passo_a_Passo_da_Loja.html">03_Loja/Guia_Passo_a_Passo_da_Loja.html</a></td><td>Como montar a loja na Nuvemshop, fazer o pedido de teste e tirar os 17 prints.</td></tr>
+  <tr><td><a href="03_Loja/Cadastro_dos_Produtos.html">03_Loja/Cadastro_dos_Produtos.html</a></td><td>Ficha de cada produto para copiar e colar no painel (com prompt de foto).</td></tr>
+  <tr><td><a href="03_Loja/Textos_da_Loja.html">03_Loja/Textos_da_Loja.html</a></td><td>Páginas Sobre, Contato, Trocas, Frete, Guia de tamanhos, Aviso de privacidade, cookies, rodapé e e-mails.</td></tr>
+  <tr><td>03_Loja/imagens</td><td>Logo, ícone (favicon) e banner da página inicial.</td></tr>
+  <tr><td><a href="04_Apresentacao/Roteiro_e_Arguicao.html">04_Apresentacao/Roteiro_e_Arguicao.html</a></td><td>Divisão dos 15 minutos entre os 4 integrantes e as respostas, com as contas, das perguntas da arguição.</td></tr>
+</table>
+
+<h2>A loja já está no ar</h2>
+<p><b>Link:</b> <a href="https://aumineiro.lojavirtualnuvem.com.br">aumineiro.lojavirtualnuvem.com.br</a>. Montada em 25/11/2026: 7 categorias, 10 produtos (25 variações com SKU e estoque), 6 páginas no menu, logo, banner, cores, faixa de avisos, rodapé com dados legais, frete por CEP (Correios), frete grátis PAC no Sudeste acima de R$ 149, Nuvem Pago com 3x sem juros (parcela mínima R$ 30) e cupom VOLTEI10. 11 dos 17 prints já estão em <code>01_Relatorio/prints/</code>.</p>
+<p><b>O que mudou em relação ao plano inicial</b> (já corrigido em todos os arquivos): o plano grátis não permite desconto no Pix, então a loja não oferece; o 3x sem juros custa 6,26% de juros para a loja (dado do painel); o frete PAC real para SP saiu R$ 20,82; o e-mail de carrinho abandonado é manual no plano grátis. Com isso, a sobra do pedido médio ficou em R$ 56,48 (50,9%) e o LTV ÷ CAC em 2,58.</p>
+
+<h2>O que falta (só o grupo pode fazer)</h2>
+<ol>
+  <li><b>Ativar a verificação em duas etapas</b> no painel (nome da loja &gt; Medidas de segurança &gt; Ativar), com o Google Authenticator no celular. Está <b>pendente</b> e a Nuvemshop restringe o painel se não ativar. Depois tire o print <code>16-2fa.png</code>.</li>
+  <li><b>Contato:</b> nas páginas Contato e Aviso de privacidade, troque <code>[E-MAIL DA LOJA]</code>, <code>[WHATSAPP DA LOJA]</code> e <code>[NOME DO ENCARREGADO]</code> (Loja online &gt; Páginas). Depois refaça o print 17, se quiser.</li>
+  <li><b>Pedido de teste</b> (Guia, passo 8): o carrinho do seu Chrome já tem Peitoral + Bandana. Use e-mail e CPF diferentes dos da conta, escolha Pix, <b>não pague</b> e cancele o pedido como "Venda de teste". Prints <code>07-checkout-convidado</code>, <code>08-pagamento</code>, <code>11-pedido-confirmado</code> e <code>12-email-confirmacao</code>.</li>
+  <li><b>Print do HTTPS</b> (<code>15-https.png</code>): clique no cadeado da barra de endereço com a loja aberta.</li>
+  <li><b>Preencher o que está em amarelo no relatório</b> (data do teste, tabela de atritos, coluna "o que o grupo revisou" na declaração de IA) e dar dois cliques em <code>gerar_pdf.command</code>.</li>
+  <li><b>Estudar o roteiro</b>: na arguição, qualquer um pode ser chamado para explicar os números sem ajuda da IA.</li>
+</ol>
+
+<h2>Atenção</h2>
+<div class="aviso">
+<ul style="margin:0">
+  <li><b>Empresa fictícia:</b> o CNPJ e o endereço do site estão marcados como fictícios, e a faixa "loja acadêmica" avisa que nada é cobrado. Mantenham assim.</li>
+  <li><b>Pagamento real:</b> o Nuvem Pago não tem modo de teste. Não paguem o Pix do pedido de teste e não usem cartão de ninguém.</li>
+  <li><b>Números conferidos no painel:</b> taxas do Nuvem Pago, juros do 3x sem juros e frete real já estão na planilha. Se mudarem alguma premissa (células em azul na aba Premissas), a planilha recalcula sozinha, mas o relatório precisa ser gerado de novo (peça ao Claude).</li>
+  <li><b>Declaração de IA:</b> é obrigatória. Escrevam com sinceridade o que conferiram e mudaram.</li>
+  <li><b>Não apaguem a loja</b> até a divulgação das notas: loja fora do ar zera os critérios 02 e 03.</li>
+</ul>
+</div>
+</main>
+</body>
+</html>

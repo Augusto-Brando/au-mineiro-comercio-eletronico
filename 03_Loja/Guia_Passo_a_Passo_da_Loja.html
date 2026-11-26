@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia da Loja · Au Mineiro</title>
+<style>
+  :root { --verde:#2F5D50; --ipe:#F2B632; --grafite:#2E2E2E; --creme:#F7F1E5; --linha:#e3dccd; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#fff; color:var(--grafite); font: 16px/1.6 -apple-system, "Segoe UI", Arial, sans-serif; }
+  header { background:var(--creme); border-bottom:1px solid var(--linha); padding:28px 16px; }
+  header .wrap, main { max-width: 860px; margin: 0 auto; }
+  main { padding: 8px 16px 64px; }
+  h1 { margin:0 0 6px; font-size: 28px; }
+  h2 { margin: 40px 0 8px; font-size: 21px; color: var(--verde); border-bottom: 2px solid var(--ipe); padding-bottom: 4px; }
+  ol.passos > li { margin-bottom: 10px; }
+  .caminho { font-family: ui-monospace, Menlo, monospace; font-size: 14px; background:#f3f1ec; padding: 1px 6px; border-radius: 4px; }
+  .print { display:inline-block; font-size: 13px; background: var(--verde); color:#fff; border-radius: 4px; padding: 0 7px; margin-left: 4px; white-space: nowrap; }
+  .aviso { background:#fff6db; border:1px solid var(--ipe); border-radius:8px; padding:10px 14px; margin: 12px 0; }
+  .alerta { background:#fdecea; border:1px solid #e3a59c; border-radius:8px; padding:10px 14px; margin: 12px 0; }
+  table { border-collapse: collapse; width:100%; font-size:14px; margin: 8px 0; }
+  th, td { border:1px solid var(--linha); padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background: var(--creme); }
+  label { display:block; padding: 3px 0; }
+  input[type=checkbox] { transform: scale(1.15); margin-right: 8px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Guia passo a passo: loja Au Mineiro na Nuvemshop</h1>
+  <div>Ordem sugerida para montar a loja, testar e tirar os prints do relatório. Tempo estimado: 3 a 4 horas com duas pessoas.</div>
+  <div class="aviso" style="background:#e9f5ee;border-color:#2F5D50"><b>Status em 25/11/2026: a loja já foi montada pelo Claude</b> em <b>aumineiro.lojavirtualnuvem.com.br</b>.<br>
+Já feito: 7 categorias; 10 produtos com foto, descrição, variações, SKU, estoque e peso; 6 páginas (Sobre nós, Contato, Trocas e devoluções, Frete e pagamento, Guia de tamanhos, Aviso de privacidade) no menu; logo, ícone, cores, banner, faixa de avisos e rodapé com dados legais; centro de distribuição em Juiz de Fora (frete por CEP funcionando); frete grátis PAC para o Sudeste acima de R$ 149; Nuvem Pago com 3x sem juros e parcela mínima de R$ 30; cupom VOLTEI10.<br>
+<b>Falta para vocês:</b> conferir a verificação em duas etapas (passo 1), preencher e-mail/WhatsApp de contato e o nome do encarregado nas páginas Contato e Aviso de privacidade, fazer o pedido de teste (passo 8) e tirar os prints (passo 9). Os passos 2 a 7 servem só de referência para os prints.</div>
+<div class="aviso">Os caminhos do painel foram conferidos na Central de Atendimento da Nuvemshop em novembro de 2026. Se algum menu estiver com outro nome, procure pela palavra-chave na busca do painel. As etiquetas <span class="print">print 01</span> indicam o print que o relatório espera, com o nome do arquivo.</div>
+</div></header>
+<main>
+
+<h2>1. Criar a loja e proteger a conta</h2>
+<ol class="passos">
+  <li>Crie um e-mail para a loja (por exemplo, um Gmail do grupo) e use-o em tudo: Nuvemshop, contato e privacidade.</li>
+  <li>Em <b>nuvemshop.com.br</b>, crie a loja no <b>plano Começo</b> (grátis, sem prazo). Nome: Au Mineiro. O endereço será algo como <span class="caminho">aumineiro.lojavirtualnuvem.com.br</span>. Esse é o link do relatório.</li>
+  <li>Ative a <b>verificação em duas etapas</b> (ela é obrigatória na Nuvemshop): <span class="caminho">nome da loja (canto superior direito) &gt; Medidas de segurança &gt; Ativar</span>. Leia o QR Code com o Google Authenticator e guarde as chaves de recuperação. <span class="print">print 16 · 16-2fa.png</span></li>
+  <li>Preencha os dados da empresa e de contato em <span class="caminho">Configurações &gt; Informações de contato</span>, usando a razão social, o CNPJ fictício e o endereço de <i>Textos_da_Loja.html</i>, seção 11.</li>
+</ol>
+
+<h2>2. Vitrine (layout Ipanema)</h2>
+<ol class="passos">
+  <li><span class="caminho">Loja online &gt; Layout &gt; Editar layout</span>. Envie o logo (<i>imagens/logo_au_mineiro.png</i>) e o favicon (<i>imagens/icone_favicon.png</i>). Cores: principal #2F5D50, destaque #F2B632.</li>
+  <li>Página inicial: banner <i>imagens/banner_home.png</i>, com link para todos os produtos. Barra de anúncio: texto da seção 2 dos Textos (loja acadêmica).</li>
+  <li>Em <span class="caminho">Detalhe do produto</span>, ligue "Mostrar a calculadora de frete na página de produto".</li>
+  <li>Rodapé: texto com os dados legais (seção 11 dos Textos).</li>
+</ol>
+
+<h2>3. Páginas institucionais</h2>
+<ol class="passos">
+  <li><span class="caminho">Loja online &gt; Páginas &gt; + Criar</span>. Crie: <b>Sobre nós</b>, <b>Contato</b>, <b>Trocas e devoluções</b>, <b>Frete e pagamento</b>, <b>Guia de tamanhos</b> e <b>Aviso de privacidade</b> (com a política de cookies no final). Copie os textos de <i>Textos_da_Loja.html</i> e troque os campos amarelos.</li>
+  <li>Coloque os links no menu do rodapé em <span class="caminho">Loja online &gt; Menus</span>. <span class="print">print 02 · 02-rodape.png</span></li>
+  <li>A Nuvemshop mostra um aviso de cookies automático na entrada da loja. Abra a loja numa janela anônima e tire o print com o aviso aparecendo sobre a página de privacidade. <span class="print">print 17 · 17-privacidade-cookies.png</span></li>
+</ol>
+
+<h2>4. Categorias e produtos</h2>
+<ol class="passos">
+  <li><span class="caminho">Produtos &gt; Categorias</span>: Coleiras, Peitorais, Guias, Bandanas, Acessórios de passeio, Viagem e Kits.</li>
+  <li><span class="caminho">Produtos &gt; Adicionar produto</span>: cadastre os 10 produtos com os dados de <i>Cadastro_dos_Produtos.html</i> (nome, descrição, preço, custo, peso, medidas, variações, SKU e estoque). No plano Começo o cadastro é manual; dividam os produtos entre duas pessoas.</li>
+  <li>Fotos: pelo menos 1 por produto. Use fotos próprias, imagens livres (Pexels ou Unsplash) ou imagens geradas por IA com o prompt de cada produto. Se usar IA, anote na declaração.</li>
+  <li>Tire o print da lista de produtos no painel, com SKU e estoque visíveis <span class="print">print 04 · 04-lista-produtos.png</span>, e de uma página de produto mostrando variação, preço, parcelas e o cálculo de frete <span class="print">print 03 · 03-produto.png</span>.</li>
+  <li>Teste a busca da loja com "coleira", "peitoral" e "bandana". <span class="print">print 05 · 05-busca.png</span></li>
+</ol>
+
+<h2>5. Pagamento (Nuvem Pago)</h2>
+<ol class="passos">
+  <li><span class="caminho">Configurações &gt; Meios de pagamento &gt; Nuvem Pago</span>: ative. A ativação pede os dados do titular da loja (CPF e conta bancária de um integrante). Essa etapa é de vocês; não compartilhem esses dados no relatório.</li>
+  <li>Parcelamento: <span class="caminho">Nuvem Pago &gt; Editar configuração &gt; Parcelamento</span>. Máximo de parcelas sem juros: <b>3</b>. Valor mínimo da parcela: <b>R$ 30</b>.</li>
+  <li>Desconto no Pix: o plano Começo <b>não</b> tem desconto por meio de pagamento (verificado). Por isso a loja não oferece desconto no Pix, e a planilha e o relatório já estão ajustados.</li>
+  <li>Tire o print da configuração. <span class="print">print 09 · 09-config-nuvem-pago.png</span></li>
+</ol>
+
+<h2>6. Frete e checkout</h2>
+<ol class="passos">
+  <li><span class="caminho">Configurações &gt; Meios de envio &gt; Nuvem Envio</span>: ative com o CEP de origem em Juiz de Fora e prazo de postagem de 2 dias úteis.</li>
+  <li>Frete grátis: <span class="caminho">Descontos &gt; Frete grátis</span>. Região: Sudeste (ES, MG, RJ, SP). Valor mínimo do carrinho: <b>R$ 149</b>. <span class="print">print 10 · 10-frete-gratis.png</span> Se essa opção não aparecer no Começo, crie um cupom de frete grátis com mínimo de R$ 149 e anote como atrito.</li>
+  <li>Confira em <span class="caminho">Configurações &gt; Opções de checkout</span> que a opção "Só clientes autorizados" está <b>desligada</b> (compra sem cadastro).</li>
+  <li>Cupom de recompra: <span class="caminho">Descontos &gt; Cupons</span>, código <b>VOLTEI10</b>, 10%.</li>
+</ol>
+
+<h2>7. E-mails e carrinho abandonado</h2>
+<ol class="passos">
+  <li><span class="caminho">Vendas &gt; Carrinhos abandonados</span>: no plano Começo o envio é <b>manual</b> (o automático pede o plano Essencial). Para o print, abra um carrinho e não finalize; depois ele aparece na lista com a opção de enviar o e-mail de recuperação. <span class="print">print 13 · 13-carrinho-abandonado.png</span></li>
+  <li><span class="caminho">Configurações &gt; E-mails automáticos</span>: confira que confirmação de compra, de pagamento, de envio e de entrega estão ativas. Se der para editar no Começo, use os textos da seção 12. <span class="print">print 14 · 14-emails-automaticos.png</span></li>
+</ol>
+
+<h2>8. Pedido de teste (procedimento oficial da Nuvemshop)</h2>
+<div class="alerta"><b>Não existe modo de teste (sandbox) no Nuvem Pago.</b> Por isso, não paguem nada. Gerem o Pix e <b>não paguem</b>; depois cancelem o pedido. Não usem cartão de ninguém: para o cartão basta o print da tela de pagamento com as parcelas.</div>
+<ol class="passos">
+  <li>Abra a loja numa <b>janela anônima</b>. Use um e-mail e um CPF <b>diferentes</b> dos cadastrados na Nuvemshop (com os mesmos dados o pedido não fecha). O artigo oficial sugere o CPF de teste 123.456.789-09. Use um CEP de entrega diferente do CEP de origem.</li>
+  <li>Adicione dois produtos (por exemplo, Peitoral + Bandana, que passam de R$ 149) e calcule o frete no carrinho. <span class="print">print 06 · 06-carrinho-frete.png</span></li>
+  <li>Clique em "Finalizar compra" e preencha os dados sem criar conta. <span class="print">print 07 · 07-checkout-convidado.png</span></li>
+  <li>Na tela de pagamento, mostre Pix, boleto e cartão com 3x sem juros. <span class="print">print 08 · 08-pagamento.png</span> Escolha <b>Pix</b> e clique em "Fazer pedido". <span class="print">print 11 · 11-pedido-confirmado.png</span></li>
+  <li>Abra o e-mail de confirmação recebido. <span class="print">print 12 · 12-email-confirmacao.png</span></li>
+  <li>Cancele: <span class="caminho">Vendas &gt; Lista de vendas &gt; pedido &gt; Mais opções &gt; Cancelar</span>, motivo <b>"Venda de teste"</b>, marque <b>"Restaurar estoque"</b>.</li>
+  <li><b>Anote cada atrito</b> (o que travou e o que vocês mudaram) e preencha a tabela "Pedido de teste: registro de atritos" do relatório. Problemas comuns: frete que não aparece por falta de peso ou medidas no produto; pedido que não fecha com o CPF do lojista; parcelas que somem em produto barato por causa da parcela mínima; e-mail que cai no spam.</li>
+</ol>
+
+<h2>9. Prints finais e PDF</h2>
+<ol class="passos">
+  <li>Página inicial <span class="print">print 01 · 01-home.png</span> e cadeado HTTPS na barra do navegador (clique no cadeado para mostrar "conexão segura") <span class="print">print 15 · 15-https.png</span>.</li>
+  <li>Salve todos os prints em <b>01_Relatorio/prints/</b> com os nomes exatos (por exemplo, <code>06-carrinho-frete.png</code>).</li>
+  <li>Preencha no arquivo <b>01_Relatorio/Relatorio_AuMineiro.html</b> o que está em amarelo: link da loja, data do teste, atritos e o que o grupo revisou (declaração de IA). Ou peça ao Claude para preencher com o que aconteceu.</li>
+  <li>Dê dois cliques em <b>01_Relatorio/gerar_pdf.command</b>: o PDF é refeito com os prints e o checklist marca sozinho os itens com evidência.</li>
+</ol>
+
+<h2>Lista de prints</h2>
+<table>
+  <tr><th>Arquivo</th><th>O que mostrar</th></tr>
+  <tr><td>01-home.png</td><td>Página inicial com banner e faixa de benefícios</td></tr>
+  <tr><td>02-rodape.png</td><td>Rodapé com páginas institucionais, CNPJ e endereço</td></tr>
+  <tr><td>03-produto.png</td><td>Página de produto com variação, preço, parcelas e frete por CEP</td></tr>
+  <tr><td>04-lista-produtos.png</td><td>Painel com os 10 produtos, SKU e estoque</td></tr>
+  <tr><td>05-busca.png</td><td>Resultado da busca interna</td></tr>
+  <tr><td>06-carrinho-frete.png</td><td>Carrinho com frete e prazo calculados</td></tr>
+  <tr><td>07-checkout-convidado.png</td><td>Checkout sem cadastro obrigatório</td></tr>
+  <tr><td>08-pagamento.png</td><td>Opções de pagamento: Pix, boleto, cartão e parcelas</td></tr>
+  <tr><td>09-config-nuvem-pago.png</td><td>Configuração do Nuvem Pago (3x sem juros, parcela mínima R$ 30)</td></tr>
+  <tr><td>10-frete-gratis.png</td><td>Regra de frete grátis (Sudeste, a partir de R$ 149)</td></tr>
+  <tr><td>11-pedido-confirmado.png</td><td>Tela de confirmação do pedido de teste</td></tr>
+  <tr><td>12-email-confirmacao.png</td><td>E-mail de confirmação recebido</td></tr>
+  <tr><td>13-carrinho-abandonado.png</td><td>Lista de carrinhos abandonados com opção de enviar o e-mail</td></tr>
+  <tr><td>14-emails-automaticos.png</td><td>Lista de e-mails automáticos ativos</td></tr>
+  <tr><td>15-https.png</td><td>Cadeado HTTPS e certificado válido</td></tr>
+  <tr><td>16-2fa.png</td><td>Verificação em duas etapas ativa</td></tr>
+  <tr><td>17-privacidade-cookies.png</td><td>Aviso de privacidade com o aviso de cookies aparecendo</td></tr>
+</table>
+
+<h2>Controle do grupo</h2>
+<p style="font-size:14px">Marque conforme for fazendo (fica salvo só neste navegador).</p>
+<div id="controle"></div>
+</main>
+<script>
+(function () {
+  var itens = ["Loja criada no plano Começo", "Verificação em duas etapas ativa", "Dados da empresa e contato", "Logo, cores e banner",
+    "Páginas institucionais publicadas", "10 produtos cadastrados com foto", "Nuvem Pago ativo com 3x sem juros", "Nuvem Envio e frete grátis",
+    "Carrinho abandonado (envio manual)", "Pedido de teste feito e cancelado", "17 prints salvos na pasta", "Campos amarelos do relatório preenchidos", "PDF gerado (até 12 páginas)"];
+  var salvo = {};
+  try { salvo = JSON.parse(localStorage.getItem('aumineiro-guia') || '{}'); } catch (e) {}
+  var box = document.getElementById('controle');
+  itens.forEach(function (t, i) {
+    var l = document.createElement('label'); var c = document.createElement('input'); c.type = 'checkbox'; c.checked = !!salvo[i];
+    c.addEventListener('change', function () { salvo[i] = c.checked; try { localStorage.setItem('aumineiro-guia', JSON.stringify(salvo)); } catch (e) {} });
+    l.appendChild(c); l.appendChild(document.createTextNode(t)); box.appendChild(l);
+  });
+})();
+</script>
+</body>
+</html>
