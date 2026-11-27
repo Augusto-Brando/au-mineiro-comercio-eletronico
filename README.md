@@ -36,9 +36,10 @@ Principais números: sobra de **R$ 56,48 por pedido (51%)** na loja própria e *
 
 | Pasta | Conteúdo |
 |---|---|
-| `01_Relatorio/` | Relatório em PDF (12 páginas, com checklist de lançamento e declaração de uso de IA nos anexos) e os 17 prints da loja usados nele |
+| `01_Relatorio/` | Relatório em PDF (10 páginas, com checklist de lançamento e declaração de uso de IA nos anexos) e os 17 prints da loja usados nele |
 | `02_Planilha/` | Unidade econômica dos 10 produtos, comparação de canais (loja própria, Mercado Livre e Shopee), pedido médio, teste do frete e metas dos indicadores |
 | `03_Loja/imagens/` | Logo, ícone, banners (computador e celular) e ilustrações dos produtos |
+| `04_Apresentacao/` | Pitch deck da apresentação em PDF (5 slides) |
 
 ## Observações
 
